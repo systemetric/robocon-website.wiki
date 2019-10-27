@@ -1,6 +1,6 @@
 Keys were generated for RC 2020 using, to deploy these to the website you will need to ask Brenden (@mrbbot)
 
-```js
+```py
 from hashlib import md5
 from pymongo import MongoClient
 
