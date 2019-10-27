@@ -1,6 +1,6 @@
 # Getting Started 
 
-If a user has not edited the website before please follow the instructions: https://github.com/systemetric/robocon-website/wiki/Adding-new-users-to-the-website
+If a user has not edited the website before please follow the instructions avaliable at: https://github.com/systemetric/robocon-website/wiki/Adding-new-users-to-the-website
 
 To alter the website Go-To https://hr-robocon.org/admin/ and sign-in using an account with push access to this repository. This will let you into the CMS (Content Management System) for the website. The pages are organised by category in the left side bar. You can view the contents of a page by clicking on it. 
 
